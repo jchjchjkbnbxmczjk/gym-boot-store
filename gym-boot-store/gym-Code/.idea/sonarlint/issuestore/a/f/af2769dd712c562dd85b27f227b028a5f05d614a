@@ -1,0 +1,8 @@
+
+^
+java:S1192"HDefine a constant instead of duplicating this literal "/files/" 3 times.(‘‡ùÈ
+o	java:S115"ZRename this constant name to match the regular expression '^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$'.(‘‡ùÈ
+e
+java:S3252I"OUse static access with "cn.hutool.core.text.CharSequenceUtil" for "isNotEmpty".(€Âü
+t
+java:S2142n"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(”ı¾

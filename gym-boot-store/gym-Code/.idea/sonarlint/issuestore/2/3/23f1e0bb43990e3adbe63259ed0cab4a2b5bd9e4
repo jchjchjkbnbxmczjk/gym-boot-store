@@ -1,0 +1,14 @@
+
+Š
+java:S1488´"gImmediately return this expression instead of assigning it to the temporary variable "recommendResult".(Œâ½¼şÿÿÿÿ8Ã¶ÀÅ1
+q
+java:S3252b"OUse static access with "com.github.pagehelper.page.PageMethod" for "startPage".(çø¤ÿÿÿÿÿ8Í¹ÀÅ1
+t
+java:S3776w"RRefactor this method to reduce its Cognitive Complexity from 23 to the 15 allowed.(öè‹Íøÿÿÿÿ8Ğ¹ÀÅ1
+N
+java:S1481"+Remove this unused "result" local variable.(İäĞúûÿÿÿÿ8Ô¹ÀÅ1
+^	java:S125¹"<This block of commented-out lines of code should be removed.(ó‹´•ıÿÿÿÿ8Ú¹ÀÅ1
+A
+java:S2119É"Save and re-use this "Random".(Í“Àõıÿÿÿÿ8Ş¹ÀÅ1
+Q
+java:S1144Å"3Remove this unused private "getRandomGoods" method.(ÆÆÏ»8à¹ÀÅ1
